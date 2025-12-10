@@ -1,4 +1,4 @@
-package org.example.reservationservice.feign;
+package org.example.reservationservice.domain.dto.feign;
 
 import lombok.Getter;
 import lombok.Setter;
